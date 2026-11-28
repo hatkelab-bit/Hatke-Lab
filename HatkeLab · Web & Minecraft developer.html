@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HatkeLab · Web & Minecraft developer</title>
+<meta name="description" content="HatkeLab builds websites, Minecraft servers and the plugin configs that hold them together.">
+<meta property="og:title" content="HatkeLab · Web & Minecraft developer">
+<meta property="og:description" content="Websites, Minecraft servers and plugin configuration.">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500;700&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d121c;--ink:#e8ebf2;--dim:#9aa4b8;--faint:#2a3347;--accent:#5b93ff;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f4ef;--ink:#1b2130;--dim:#5d6678;--faint:#d9d5ca;--accent:#2557d6;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f6f4ef;--ink:#1b2130;--dim:#5d6678;--faint:#d9d5ca;--accent:#2557d6;color-scheme:light}
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+::selection{background:var(--accent);color:#fff}
+body{margin:0;background:var(--bg);color:var(--dim);font:400 17px/1.7 "DM Sans",system-ui,sans-serif}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px;text-decoration-thickness:2px}
+a:hover{color:var(--accent)}
+.layout{max-width:1080px;margin:0 auto;padding:0 24px}
+@media(min-width:900px){.layout{display:grid;grid-template-columns:380px 1fr;gap:60px;padding:0 40px}}
+header{padding:56px 0 20px}
+@media(min-width:900px){header{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:88px 0 48px}}
+.logo{border-radius:14px;display:block;margin-bottom:22px}
+h1{font:700 clamp(40px,7vw,50px)/1 "Bricolage Grotesque",sans-serif;color:var(--ink);margin:0 0 10px;letter-spacing:-.03em}
+.role{font:500 20px "Bricolage Grotesque",sans-serif;color:var(--ink);margin:0 0 14px}
+.tag{max-width:310px;margin:0}
+.status{font:400 12px "Silkscreen",monospace;color:var(--accent);margin-top:22px;letter-spacing:.04em}
+.status i{display:inline-block;width:8px;height:14px;background:var(--accent);vertical-align:-2px;margin-left:4px;animation:b 1.1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+nav{margin:44px 0}
+@media(max-width:899px){nav{display:none}}
+nav a{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--dim);font:500 12px "Silkscreen",monospace;letter-spacing:.08em;text-transform:uppercase;padding:9px 0}
+nav a::before{content:"";width:28px;height:2px;background:var(--faint);transition:.2s}
+nav a:hover,nav a.on{color:var(--ink)}
+nav a:hover::before,nav a.on::before{width:62px;background:var(--ink)}
+.soc{display:flex;gap:18px;margin-top:auto;padding-top:24px}
+.soc a{display:block;opacity:.8;transition:.15s}
+.soc a:hover{opacity:1;transform:translateY(-2px)}
+main{padding-bottom:40px}
+@media(min-width:900px){main{padding:88px 0 80px}}
+section{padding:56px 0;border-top:2px dashed var(--faint)}section:first-of-type{border-top:0;padding-top:0}.steps{list-style:none;padding:0;margin:0;counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:12px 0}.steps li::before{content:counter(s,decimal-leading-zero);font:400 14px Silkscreen,monospace;color:var(--accent);padding-top:3px}.steps b{color:var(--ink);font-weight:700}.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{border:1px solid var(--faint);border-radius:6px;padding:6px 12px;font-size:14.5px;color:var(--ink)}
+h2{font:700 13px "Silkscreen",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:0 0 22px}
+
+section p{margin:0 0 16px}
+.sq{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='6'%3E%3Cpath d='M0 3 Q3 0 6 3 T12 3' fill='none' stroke='%235b93ff' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x left bottom/12px 6px;padding-bottom:5px;color:var(--ink)}
+.row{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:22px 16px;margin:0 -16px;border-radius:10px;transition:background .2s}
+.row:hover{background:color-mix(in srgb,var(--ink) 5%,transparent)}
+.row h3{font:700 19px "Bricolage Grotesque",sans-serif;color:var(--ink);margin:0 0 6px}
+.row p{margin:0;font-size:16px}
+.row img{margin-top:2px}
+.note{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin:0}
+.note b{color:var(--ink);font-weight:500}
+.big{font:700 clamp(26px,5vw,34px)/1.2 "Bricolage Grotesque",sans-serif;color:var(--ink);margin:0 0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border:2px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;box-shadow:4px 4px 0 var(--accent);transition:.12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--accent);color:var(--ink)}
+footer{font-size:13.5px;color:var(--dim);padding-bottom:40px}
+footer .px{font:400 11px "Silkscreen",monospace}
+</style>
+</head>
+<body>
+<div class="layout">
+<header>
+  <img class="logo" data-i="logo" alt="HatkeLab logo" width="56" height="56">
+  <h1>HatkeLab</h1>
+  <p class="role">Web &amp; Minecraft developer</p>
+  <p class="tag">I build websites, Minecraft servers, and the plugin configs that hold them together.</p>
+  <div class="status">&gt; taking on new work<i></i></div>
+  <nav aria-label="Sections">
+    <a href="#about" class="on">About</a>
+    <a href="#work">What I do</a>
+    <a href="#how">How I work</a>
+    <a href="#projects">Projects</a>
+    <a href="#tools">Tools</a>
+    <a href="#hello">Say hi</a>
+  </nav>
+  <div class="soc">
+    <a href="mailto:hatkelab@gmail.com" aria-label="Email HatkeLab"><img data-i="mail" alt="" width="26" height="26"></a>
+    <a href="https://instagram.com/hatkelab" target="_blank" rel="noopener" aria-label="HatkeLab on Instagram"><img data-i="ig" alt="" width="26" height="26"></a>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <h2>About</h2>
+  <p>Hi, I’m the founder of HatkeLab. I make websites, set up <span class="sq">Minecraft</span> servers, and spend a lot of time inside plugin config files making sure everything plays nicely together.</p>
+  <p>If a server lags, a rank system makes no sense, or a plugin keeps doing something it shouldn’t, that’s the kind of problem I like fixing. If you need a clean website for your community, I can build that too.</p>
+  <p class="note"><b>I only work with Minecraft and the web.</b> That’s on purpose. I’d rather be properly good at a few things than vaguely okay at everything.</p>
+</section>
+
+<section id="work">
+  <h2>What I do</h2>
+  <div class="row"><img data-i="web" alt="" width="40" height="40"><div><h3>Websites</h3><p>Fast, simple sites that look good on a phone first. Portfolios, landing pages, and pages for your Minecraft server (rules, ranks, store, status).</p></div></div>
+  <div class="row"><img data-i="server" alt="" width="40" height="40"><div><h3>Minecraft servers</h3><p>Setup from scratch, performance tuning, lobbies, survival, minigames. Built so players don’t notice the server, only the fun.</p></div></div>
+  <div class="row"><img data-i="config" alt="" width="40" height="40"><div><h3>Plugin configuration</h3><p>Permissions, ranks, economy, shops, kits, protection. I make your plugins agree with each other and with your idea of the server.</p></div></div>
+</section>
+
+<section id="how">
+  <h2>How I work</h2>
+  <ol class="steps">
+    <li><p><b>Talk first.</b> You tell me what you want and I ask questions until I get it.</p></li>
+    <li><p><b>Build in small steps.</b> You see progress early, so there are no big surprises at the end.</p></li>
+    <li><p><b>Keep it simple.</b> Fewer plugins and less code means things are easier to fix later.</p></li>
+    <li><p><b>Stay reachable.</b> If something breaks after launch, message me.</p></li>
+  </ol>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="big">Nothing here yet, and I’d rather say so than fake it.</p>
+  <p>HatkeLab is new. The first real project will show up on this page. It could be yours.</p>
+</section>
+
+<section id="tools">
+  <h2>Tools</h2>
+  <div class="chips"><span>HTML, CSS &amp; JavaScript</span><span>Minecraft server software</span><span>Plugin configs (YAML)</span><span>Permissions &amp; ranks</span><span>Performance tuning</span></div>
+</section>
+
+<section id="hello">
+  <h2>Say hi</h2>
+  <p class="big">Got a server or a site in mind?</p>
+  <p>Tell me what you’re building, even if it’s only a rough idea. I read every message.</p>
+  <div class="btns">
+    <a class="btn" href="mailto:hatkelab@gmail.com"><img data-i="mail" alt="" width="20" height="20">hatkelab@gmail.com</a>
+    <a class="btn" href="https://instagram.com/hatkelab" target="_blank" rel="noopener"><img data-i="ig" alt="" width="20" height="20">@hatkelab</a>
+  </div>
+</section>
+
+<footer>Made for HatkeLab. <span class="px">© <span id="y"></span></span></footer>
+</main>
+</div>
+
+<script>
+const S=(b,c='#5b93ff')=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="${c}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">${b}</svg>`;
+const I={
+logo:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#5b93ff"/><path d="M21 15v34M43 15v34M21 32h22" stroke="#0d121c" stroke-width="7" stroke-linecap="square"/></svg>`,
+web:S('<rect x="6" y="10" width="52" height="44" rx="5"/><path d="M6 22h52"/><path d="M22 34l-7 7 7 7M42 34l7 7-7 7M35 32l-6 18"/>'),
+server:S('<rect x="8" y="9" width="48" height="17" rx="3"/><rect x="8" y="38" width="48" height="17" rx="3"/><path d="M18 17.5h.1M18 46.5h.1M30 17.5h18M30 46.5h18M32 26v12"/>'),
+config:S('<path d="M8 18h48M8 32h48M8 46h48"/><circle cx="22" cy="18" r="5.5" fill="#0d121c"/><circle cx="42" cy="32" r="5.5" fill="#0d121c"/><circle cx="28" cy="46" r="5.5" fill="#0d121c"/>'),
+mail:S('<rect x="6" y="12" width="52" height="40" rx="5"/><path d="M8 16l24 20 24-20"/>','#9aa4b8'),
+ig:S('<rect x="8" y="8" width="48" height="48" rx="13"/><circle cx="32" cy="32" r="11"/><path d="M46 18h.1"/>','#9aa4b8')
+};
+const U=n=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(I[n]);
+document.querySelectorAll('img[data-i]').forEach(e=>e.src=U(e.dataset.i));
+const f=document.createElement('link');f.rel='icon';f.href=U('logo');document.head.appendChild(f);
+document.getElementById('y').textContent=new Date().getFullYear();
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-35% 0px -55% 0px'});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
